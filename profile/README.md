@@ -1,23 +1,10 @@
-<div align="center">
+<img src="https://raw.githubusercontent.com/trato-labs/.github/6302cd855d94b6e4b3ea4202598ccecdd275463c/profile/assets/trato-pixel.svg" width="100%" alt="Trato Labs — a heart in a chat bubble over a neighborhood at sunset">
 
-<img src="https://raw.githubusercontent.com/trato-labs/.github/main/profile/assets/hero.svg?v=3" width="100%"
-  alt="Trato Labs. Trato hecho. Done deal. Home repairs, booked at a price you see first. Makers of Manofiel.">
+> “La puerta del patio ya no cierra.”  
+> “The patio door won’t close.”
 
-<br><br>
+We’re building **Manofiel** so you can book a home repair as easily as you’d text a neighbor. Describe the problem in English or Spanish, see the price, and book the job in the same chat. You’ll have a record of exactly what you agreed to.
 
-**Trato Labs makes Manofiel, a chat that books home repairs.**<br>
-*Trato* is Spanish for a deal, and for the way you treat someone. We build for both.
+In Spanish, *trato* means both a deal and the way you treat someone. That’s where we got our name.
 
-<br>
-
-### What we hold to
-
-The price is shown before anyone says yes.<br>
-Money moves exactly once, and there is a record of it.<br>
-What you agreed to is stored, word for word.
-
-<br>
-
-Coming to iPhone &nbsp;·&nbsp; English and Spanish
-
-</div>
+**Coming to iPhone** · Próximamente en iPhone
