@@ -46,7 +46,7 @@
       <tspan x="68" y="320">that <tspan fill="#9FE3C6">books.</tspan></tspan>
     </text>
     <text x="72" y="376" font-size="24" fill="#D3E8DF">Say the job. See the price. A Pro comes.</text>
-    <text x="72" y="424" font-size="14.5" fill="#8FC4B0" letter-spacing=".3">Home repairs  ·  iPhone  ·  English and Spanish</text>
+    <text x="72" y="424" font-size="17" fill="#8FC4B0" letter-spacing=".2">Home repairs  ·  iPhone  ·  English and Spanish</text>
 
     <g transform="translate(716 44)">
       <rect x="-9" y="-9" width="430" height="520" rx="46" fill="#072A20" fill-opacity=".55"/>

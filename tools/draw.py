@@ -72,7 +72,7 @@ def hero():
       <tspan x="68" y="320">that <tspan fill="#9FE3C6">books.</tspan></tspan>
     </text>
     <text x="72" y="376" font-size="24" fill="#D3E8DF">Say the job. See the price. A Pro comes.</text>
-    <text x="72" y="424" font-size="14.5" fill="#8FC4B0" letter-spacing=".3">Home repairs  ·  iPhone  ·  English and Spanish</text>
+    <text x="72" y="424" font-size="17" fill="#8FC4B0" letter-spacing=".2">Home repairs  ·  iPhone  ·  English and Spanish</text>
 
     <g transform="translate(716 44)">
       <rect x="-9" y="-9" width="430" height="520" rx="46" fill="#072A20" fill-opacity=".55"/>
@@ -124,25 +124,25 @@ THEMES = {
 }
 
 STEPS = [
-    ("Say it", ["Any job, in your own words.", "Add photos if it helps."]),
+    ("Say it", ["Any job, in your words.", "Photos if it helps."]),
     ("See the price", ["Before you say yes.", "Every time."]),
-    ("Book in one tap", ["The most it can cost is held", "on your card, not charged."]),
-    ("Pay when it's done", ["Pay for the work that was done.", "The rest of the hold goes back."]),
+    ("Book in one tap", ["The most it can cost", "is held, not charged."]),
+    ("Pay when it's done", ["Pay for the work done.", "The rest goes back."]),
 ]
 
 
 def flow(t):
-    w, gap, h = 276, 32, 216
+    w, gap, h = 276, 32, 232
     parts = []
     for i, (title, lines) in enumerate(STEPS):
         x = i * (w + gap)
         parts.append(
             f'<g transform="translate({x} 2)">'
             f'<rect x="1" width="{w - 2}" height="{h}" rx="24" fill="{t["card"]}" stroke="{t["stroke"]}" stroke-width="1.5"/>'
-            f'<circle cx="46" cy="50" r="20" fill="{t["wash"]}"/>'
-            f'<text x="46" y="56.5" font-size="18" font-weight="700" fill="{t["accent"]}" text-anchor="middle">{i + 1}</text>'
-            f'<text x="26" y="116" font-size="22" font-weight="700" fill="{t["ink"]}" letter-spacing="-.3">{title}</text>'
-            + "".join(f'<text x="26" y="{150 + 23 * n}" font-size="14.5" fill="{t["quiet"]}">{ln}</text>'
+            f'<circle cx="48" cy="52" r="24" fill="{t["wash"]}"/>'
+            f'<text x="48" y="59.5" font-size="21" font-weight="700" fill="{t["accent"]}" text-anchor="middle">{i + 1}</text>'
+            f'<text x="24" y="128" font-size="24" font-weight="700" fill="{t["ink"]}" letter-spacing="-.4">{title}</text>'
+            + "".join(f'<text x="24" y="{166 + 27 * n}" font-size="18" fill="{t["quiet"]}">{ln}</text>'
                       for n, ln in enumerate(lines)) + '</g>')
         if i < 3:
             cx = x + w + gap / 2
@@ -162,18 +162,18 @@ RULES = [
 
 
 def rules(t):
-    w, gap, h = 584, 32, 104
+    w, gap, h = 584, 32, 116
     parts = []
     for i, (title, sub) in enumerate(RULES):
         x, y = (i % 2) * (w + gap), 2 + (i // 2) * (h + 24)
         parts.append(
             f'<g transform="translate({x} {y})">'
             f'<rect x="1" width="{w - 2}" height="{h}" rx="24" fill="{t["card"]}" stroke="{t["stroke"]}" stroke-width="1.5"/>'
-            f'<circle cx="52" cy="52" r="22" fill="{t["accent"]}"/>'
-            f'<polyline points="42,52.5 49,59.5 62.5,45" fill="none" stroke="{t["on"]}" stroke-width="3.4" '
+            f'<circle cx="54" cy="58" r="24" fill="{t["accent"]}"/>'
+            f'<polyline points="43,58.5 50.5,66 65,50.5" fill="none" stroke="{t["on"]}" stroke-width="3.6" '
             f'stroke-linecap="round" stroke-linejoin="round"/>'
-            f'<text x="94" y="47" font-size="20" font-weight="700" fill="{t["ink"]}" letter-spacing="-.2">{title}</text>'
-            f'<text x="94" y="73" font-size="15" fill="{t["quiet"]}">{sub}</text></g>')
+            f'<text x="98" y="52" font-size="24" font-weight="700" fill="{t["ink"]}" letter-spacing="-.4">{title}</text>'
+            f'<text x="98" y="82" font-size="18" fill="{t["quiet"]}">{sub}</text></g>')
     total = 2 * h + 24 + 4
     label = "Four things Aide never cuts: " + " ".join(f"{a}. {b}" for a, b in RULES)
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 {total}" width="1200" height="{total}" role="img" '
