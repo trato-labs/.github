@@ -1,38 +1,23 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Aide-studio/.github/main/profile/assets/hero.svg?v=2" width="100%"
-  alt="Aide. A chat that books. Say the job. See the price. A Pro comes.">
+<img src="https://raw.githubusercontent.com/trato-labs/.github/main/profile/assets/hero.svg?v=3" width="100%"
+  alt="Trato Labs. Trato hecho. Done deal. Home repairs, booked at a price you see first. Makers of Manofiel.">
 
 <br><br>
 
-**Aide is a chat that books home repairs.**<br>
-Say what you need done in your own words, add a photo, and see the price before you book.<br>
-A Pro takes it, does the work, and you pay once it's done.
+**Trato Labs makes Manofiel, a chat that books home repairs.**<br>
+*Trato* is Spanish for a deal, and for the way you treat someone. We build for both.
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Aide-studio/.github/main/profile/assets/flow-dark.svg?v=2">
-  <img src="https://raw.githubusercontent.com/Aide-studio/.github/main/profile/assets/flow-light.svg?v=2" width="100%"
-    alt="How it works. 1: Say it. 2: See the price. 3: Book in one tap. 4: Pay when it's done.">
-</picture>
+### What we hold to
 
-<br><br>
+The price is shown before anyone says yes.<br>
+Money moves exactly once, and there is a record of it.<br>
+What you agreed to is stored, word for word.
 
-### Four things we never cut
+<br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Aide-studio/.github/main/profile/assets/rules-dark.svg?v=2">
-  <img src="https://raw.githubusercontent.com/Aide-studio/.github/main/profile/assets/rules-light.svg?v=2" width="100%"
-    alt="Money moves exactly once, recorded both ways. The price comes from code, never from a model's words.
-No booking when the model is down: your words are kept and you are told when it is back.
-A stored record of exactly what you agreed to.">
-</picture>
-
-<br><br>
-
-[getaide.net](https://getaide.net) &nbsp;·&nbsp; Coming to iPhone &nbsp;·&nbsp; English and Spanish
+Coming to iPhone &nbsp;·&nbsp; English and Spanish
 
 </div>
